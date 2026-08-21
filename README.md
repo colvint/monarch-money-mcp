@@ -1,3 +1,5 @@
+
+
 # Monarch Money MCP Server
 
 Archived in favor of the now officially supported [Monarch Money Connector](https://help.monarch.com/hc/en-us/articles/50207234679956-Monarch-MCP-Connector)
@@ -73,7 +75,7 @@ Get transactions with optional filtering:
 - `category_ids`: List of category IDs to filter by
 - `limit`: Maximum number of transactions to return
 
-### `get_categories`
+### `get_transaction_categories`
 List all transaction categories.
 
 ### `get_budgets`
